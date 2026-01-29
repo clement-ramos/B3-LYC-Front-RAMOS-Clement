@@ -1,0 +1,116 @@
+{
+	"nav": {
+		"home": "Home",
+		"association": "Association",
+		"events": "Events & Workshops",
+		"contact": "Contact",
+		"login": "Login",
+		"logout": "Logout",
+		"admin": "Admin"
+	},
+	"home": {
+		"title": "Art Association",
+		"title_rich": "{brand}, the art association",
+		"subtitle": "Events, workshops and meetups around art.",
+		"cta": "Explore events",
+		"presentation": {
+			"title": "Presentation video",
+			"cta": "Contact us"
+		},
+		"about": {
+			"title": "About the association",
+			"text": "We organize events and workshops to bring artists and audiences together, encouraging discovery and sharing."
+		},
+		"next": {
+			"title": "Upcoming events",
+			"more": "View all events"
+		}
+	},
+	"association": {
+		"title": "The Association",
+		"about": { "title": "History, mission and values", "text": "Introduction text about the association." },
+		"team": { "title": "Team / partner artists", "text": "Presentation of the team and partner artists." },
+		"teams": {
+			"meet": "ArtyMeet — brand guideline B (placeholder).",
+			"kit": "ArtyKit — brand guideline A (placeholder).",
+			"ste": "ArtySte — brand guideline C (placeholder).",
+			"wave": "ArtyWave — brand guideline D (placeholder)."
+		},
+		"creators": {
+			"title": "The creators",
+			"description": "Two founders passionate about making creativity accessible through workshops and events.",
+			"name1": "Creator 1",
+			"role1": "Co-founder",
+			"name2": "Creator 2",
+			"role2": "Co-founder"
+		}
+	},
+	"events": {
+		"title": "Events & Workshops",
+		"upcoming": "Upcoming",
+		"past": "Past",
+		"search": {
+			"placeholder": "Search an event…",
+			"empty": "No events match your search."
+		},
+		"status": {
+			"upcoming": "Upcoming",
+			"passed": "Passed"
+		},
+		"register": "Register",
+		"registrationTitle": "Registration — {title}",
+		"registrationNotice": "Mock registration form — your data will not be sent.",
+		"thanks": "Thanks — simulated registration recorded.",
+		"free": "free",
+		"cancel": "Cancel",
+		"close": "Close"
+	},
+	"login": {
+		"title": "Login",
+		"subtitle": "Access your space to manage your bookings.",
+		"email": "Email",
+		"password": "Password",
+		"action": "Sign in",
+		"google": "Sign in with Google",
+		"hint": "Google authentication will be available soon.",
+		"create": "Create an account",
+		"placeholder": {
+			"email": "you{'@'}example.com",
+			"password": "••••••••"
+		}
+	},
+	"signin": {
+		"title": "Create Account",
+		"subtitle": "Sign up to access the dashboard",
+		"name": "Name",
+		"email": "Email",
+		"password": "Password",
+		"action": "Create account",
+		"have": "Already have an account? Login",
+		"placeholder": {
+			"name": "Your name",
+			"email": "you{'@'}example.com",
+			"password": "••••••••"
+		}
+	},
+	"contact": {
+		"title": "Contact",
+		"form": {
+			"name": "Name",
+			"email": "Email",
+			"message": "Your message",
+			"send": "Send"
+		},
+		"info": {
+			"title": "Practical information",
+			"text": "Address, hours, access and social networks."
+		}
+		,
+		"login": {
+			"title": "Login",
+			"subtitle": "Access your space to manage your bookings.",
+			"google": "Sign in with Google",
+			"hint": "Google authentication will be available soon."
+		}
+	}
+}

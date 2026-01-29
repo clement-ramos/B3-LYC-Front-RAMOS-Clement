@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Public Sans', sans-serif;
+
+  /* Custom palettes added for site branding */
+  /* Main */
+  --color-main-500: #EA542D;
+  --color-secondary-100: #FEF2E2;
+  --color-black-900: #0A090C;
+  --color-white-50: #F2F0EF;
+
+  /* Arty Meet */
+  --color-arty-meet-700: #881811;
+  --color-arty-meet-100: #F2A8CB;
+
+  /* Arty Kit */
+  --color-arty-kit-100: #F6F08A;
+  --color-arty-kit-700: #553B25;
+
+  /* Arty Wave */
+  --color-wave-700: #124B93;
+  --color-wave-100: #B9DBBB;
+
+  /* Arty'Ste */
+  --color-ste-500: #9771AF;
+  --color-ste-900: #2D2C2D;
+}
+
+/* Prevent accidental horizontal overflow from full-bleed elements */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Make media responsive and avoid overflow from iframes/images */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Navbar active link style */
+.nav-link--active {
+  color: var(--color-main-500) !important;
+  font-weight: 600;
+}
+
+.nav-link--active:hover {
+  text-decoration: underline;
+}
+
+/* Accent utilities using site main color */
+.text-accent { color: var(--color-main-500); }
+.bg-accent { background: var(--color-main-500); color: #fff; }
+.bg-accent:hover { filter: brightness(0.95); }
+
+section {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}

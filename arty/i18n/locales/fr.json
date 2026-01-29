@@ -1,0 +1,116 @@
+{
+	"nav": {
+		"home": "Accueil",
+		"association": "Association",
+		"events": "Événements & Ateliers",
+		"contact": "Contact",
+		"login": "Connexion",
+		"logout": "Déconnexion",
+		"admin": "Admin"
+	},
+	"home": {
+		"title": "Arty, Association artistique",
+		"title_rich": "{brand}, Association artistique",
+		"subtitle": "Là où la créativité crée du lien.",
+		"cta": "Découvrir les événements",
+		"presentation": {
+			"title": "Vidéo de présentation",
+			"cta": "Nous contacter"
+		},
+		"about": {
+			"title": "Présentation de l’association",
+			"text": "Nous organisons des événements et ateliers pour rassembler artistes et public, favoriser la découverte et le partage."
+		},
+		"next": {
+			"title": "Prochains événements",
+			"more": "Voir tous les événements"
+		}
+	},
+	"association": {
+		"title": "Arty c'est quoi au juste ?",
+		"about": { "title": "Historique, mission et valeurs", "text": "Arty, c’est une association qui fait ressortir ta créativité à travers des ateliers ludiques et variés. Peinture, DIY, couture, scrapbooking… il y en a pour tous les goûts ! On vient pour créer, papoter, apprendre et surtout passer un bon moment. Pas besoin d’être pro, ici tout le monde a sa place. Chez Arty, on croit que l’imagination, ça se cultive ensemble !" },
+		"team": { "title": "Équipe / artistes partenaires", "text": "Présentation de l’équipe et des artistes partenaires." },
+		"teams": {
+			"meet": "ArtyMeet — charte graphique B (placeholder).",
+			"kit": "ArtyKit — charte graphique A (placeholder).",
+			"ste": "ArtySte — charte graphique C (placeholder).",
+			"wave": "ArtyWave — charte graphique D (placeholder)."
+		},
+		"creators": {
+			"title": "Les créatrices",
+			"description": "Deux fondatrices passionnées qui rendent la créativité accessible grâce à des ateliers et des événements.",
+			"name1": "Créatrice 1",
+			"role1": "Co-fondatrice",
+			"name2": "Créatrice 2",
+			"role2": "Co-fondatrice"
+		}
+	},
+	"events": {
+		"title": "Événements & Ateliers",
+		"upcoming": "À venir",
+		"past": "Précédents",
+		"search": {
+			"placeholder": "Rechercher un événement…",
+			"empty": "Aucun événement ne correspond à votre recherche."
+		},
+		"status": {
+			"upcoming": "À venir",
+			"passed": "Passé"
+		},
+		"register": "S'inscrire",
+		"registrationTitle": "Inscription — {title}",
+		"registrationNotice": "Formulaire d'inscription fictif — vos données ne seront pas envoyées.",
+		"thanks": "Merci — inscription simulée enregistrée.",
+		"free": "gratuit",
+		"cancel": "Annuler",
+		"close": "Fermer"
+	},
+	"login": {
+		"title": "Connexion",
+		"subtitle": "Accédez à votre espace pour gérer vos réservations.",
+		"email": "Email",
+		"password": "Mot de passe",
+		"action": "Se connecter",
+		"google": "Se connecter avec Google",
+		"hint": "L’authentification Google sera bientôt disponible.",
+		"create": "Créer un compte",
+		"placeholder": {
+			"email": "vous{'@'}exemple.com",
+			"password": "••••••••"
+		}
+	},
+	"signin": {
+		"title": "Créer un compte",
+		"subtitle": "Inscrivez-vous pour accéder au tableau de bord",
+		"name": "Nom",
+		"email": "Email",
+		"password": "Mot de passe",
+		"action": "Créer un compte",
+		"have": "Déjà un compte ? Se connecter",
+		"placeholder": {
+			"name": "Votre nom",
+			"email": "vous{'@'}exemple.com",
+			"password": "••••••••"
+		}
+	},
+	"contact": {
+		"title": "Contact",
+		"form": {
+			"name": "Nom",
+			"email": "Email",
+			"message": "Votre message",
+			"send": "Envoyer"
+		},
+		"info": {
+			"title": "Informations pratiques",
+			"text": "Adresse, horaires, accès et réseaux sociaux."
+		}
+		,
+		"login": {
+			"title": "Connexion",
+			"subtitle": "Accédez à votre espace pour gérer vos réservations.",
+			"google": "Se connecter avec Google",
+			"hint": "L’authentification Google sera bientôt disponible."
+		}
+	}
+}
